@@ -21,7 +21,7 @@ A responsive personal portfolio website showcasing my technical skills, projects
 
 ## Live Website
 Visit My Portfolio
-(https://ppraju7709.github.io/prajakta_portfolio/)
+https://ppraju7709.github.io/prajakta_portfolio/
 
 ## GitHub Repository
 https://github.com/ppraju7709/prajakta_portfolio
