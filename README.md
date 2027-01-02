@@ -5,8 +5,8 @@ A responsive personal portfolio website showcasing my technical skills, projects
 
 ## Technologies Used
 - HTML5
-- CSS3
-- Responsive Web Design
+- CSS
+- Responsive Web-Design
 - Git & GitHub
 
 ## Features
